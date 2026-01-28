@@ -1,17 +1,6 @@
 <?php
-abstract class Person {
-    protected $name;
-    protected $email;
-    protected $phone;
+require_once "Person.php";
 
-    public function __construct($name, $email, $phone) {
-        $this->name = $name;
-        $this->email = $email;
-        $this->phone = $phone;
-    }
-
-    abstract public function getRole();
-}
 class Student extends Person {
     private $studentId;
     private $course;
@@ -49,3 +38,4 @@ class Student extends Person {
         ];
     }
 }
+?>
